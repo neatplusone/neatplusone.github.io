@@ -133,6 +133,18 @@
       ]
     },
     {
+      "name": "brext-sourcemap-detector",
+      "category": "browser",
+      "description": "Finds JavaScript and CSS sourcemaps exposed by the sites you visit, checks which ones can actually be downloaded, and lets you browse the original sources and save them as a ZIP. On Firefox Add-ons and the Chrome Web Store.",
+      "language": "JavaScript",
+      "updated": "2026-10-30",
+      "tags": [
+        "Firefox",
+        "Chrome",
+        "sourcemaps"
+      ]
+    },
+    {
       "name": "brext-ServerSpy",
       "category": "browser",
       "description": "Shows the IP address, server software and HTTP response headers of the site you are visiting, with lookup links for the IP. Manifest V3, no dependencies.",
