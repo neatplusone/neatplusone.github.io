@@ -75,6 +75,27 @@
       }
     },
     {
+      "name": "webtron",
+      "category": "selfhosted",
+      "description": "Price and content change tracker you run yourself. Paste a product URL and it finds the price; when it drops, or a page changes, you get a push notification through ntfy, an email or a webhook.",
+      "language": "Python",
+      "license": "MIT",
+      "updated": "2026-12-25",
+      "tags": [
+        "price tracker",
+        "change detection",
+        "ntfy"
+      ],
+      "featured": {
+        "title": "Webtron",
+        "summary": "A self-hosted price and content change tracker: paste a URL, Auto-detect finds the price, and when it drops you hear about it through ntfy, email or a webhook. Python backend, plain HTML frontend. MIT.",
+        "image": "assets/webtron-walkthrough.jpg",
+        "imageAlt": "Webtron showing three months of price history for a gravel wheelset, with a price-drop notification from 649 to 549 EUR.",
+        "video": "https://vidd.la/v/iwydWnxeYb",
+        "links": []
+      }
+    },
+    {
       "name": "brext-tubeplus",
       "category": "browser",
       "description": "Small YouTube player add-on: a default playback speed that sticks, a speed button, volume boost up to 600% and frame screenshots. No dependencies and no tracking.",
