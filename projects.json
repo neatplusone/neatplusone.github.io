@@ -99,6 +99,7 @@
       "name": "brext-tubeplus",
       "category": "browser",
       "description": "Small YouTube player add-on: a default playback speed that sticks, a speed button, volume boost up to 600% and frame screenshots. No dependencies and no tracking.",
+      "go8": "tubeplus",
       "language": "JavaScript",
       "updated": "2026-12-10",
       "tags": [
@@ -111,6 +112,7 @@
       "name": "brext-barbora",
       "category": "browser",
       "description": "Changes Barbora shop URLs so that product lists are sorted cheapest first by default.",
+      "go8": "barbora-url-modifier",
       "language": "JavaScript",
       "updated": "2026-11-22",
       "tags": [
@@ -123,6 +125,7 @@
       "name": "brext-24H-BrowserTimeEverywhere",
       "category": "browser",
       "description": "Rewrites 12-hour times on web pages as 24-hour times, including ranges such as “3–6 pm”. Settings per site in the toolbar popup. Also comes as a userscript.",
+      "go8": "force-24-hour-time",
       "language": "JavaScript",
       "updated": "2026-11-01",
       "stars": 5,
@@ -135,7 +138,8 @@
     {
       "name": "brext-sourcemap-detector",
       "category": "browser",
-      "description": "Finds JavaScript and CSS sourcemaps exposed by the sites you visit, checks which ones can actually be downloaded, and lets you browse the original sources and save them as a ZIP. On Firefox Add-ons and the Chrome Web Store.",
+      "description": "Finds JavaScript and CSS sourcemaps exposed by the sites you visit, checks which ones can actually be downloaded, and lets you browse the original sources and save them as a ZIP. On go8, Firefox Add-ons and the Chrome Web Store.",
+      "go8": "sourcemap-detector",
       "language": "JavaScript",
       "updated": "2026-10-30",
       "tags": [
@@ -148,6 +152,7 @@
       "name": "brext-ServerSpy",
       "category": "browser",
       "description": "Shows the IP address, server software and HTTP response headers of the site you are visiting, with lookup links for the IP. Manifest V3, no dependencies.",
+      "go8": "server-spy",
       "language": "JavaScript",
       "upstream": "100apps/ServerSpy",
       "updated": "2026-10-25",
@@ -252,6 +257,7 @@
       "fork": true,
       "upstream": "54ac/stream-detector",
       "description": "Firefox add-on that keeps track of the manifests used by streaming protocols on a page and helps download the media. This fork can leave cookies out, clean the page title with a regex, use the page title as the default file name, and build an mpv command with the referrer.",
+      "go8": "stream-detector-plus",
       "language": "JavaScript",
       "license": "MPL-2.0",
       "updated": "2026-11-01",
@@ -270,6 +276,7 @@
       "fork": true,
       "upstream": "painty/CSS-Used-ChromeExt",
       "description": "Collects every CSS rule used by a selected element and its children. A fork of the CSS Used extension that also runs in Firefox.",
+      "go8": "css-used",
       "language": "TypeScript",
       "license": "MIT",
       "updated": "2026-10-30",

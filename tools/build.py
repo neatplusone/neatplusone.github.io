@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "projects.json"
 PAGE = ROOT / "index.html"
+GO8 = "https://go8.eu/app/"
 GITHUB = "https://github.com/"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 REPO_NAME = re.compile(r"^[A-Za-z0-9._-]+$")
@@ -69,6 +70,8 @@ def validate(data):
                 fail("%s: %r must be true or false" % (where, key))
         if not isinstance(p.get("tags", []), list):
             fail("%s: \"tags\" must be a list" % where)
+        if "go8" in p and not re.fullmatch(r"[a-z0-9-]+", str(p["go8"])):
+            fail("%s: \"go8\" must be the app's slug on go8.eu, like sourcemap-detector" % where)
         featured = p.get("featured")
         if featured:
             urls = [featured.get("video")] + [l.get("url") for l in featured.get("links", [])]
@@ -112,6 +115,8 @@ def render_entry(p, org, labels):
             "<li>%s</li>" % e(tag) for tag in p["tags"]))
     out.append('</div><ul class="entry-meta">')
     out.append('<li class="cat cat-%s">%s</li>' % (e(p["category"]), e(labels[p["category"]])))
+    if p.get("go8"):
+        out.append('<li><a class="go8" href="%s%s">Download from go8</a></li>' % (GO8, e(p["go8"])))
     lang_license = " \u00b7 ".join(x for x in (p.get("language"), p.get("license")) if x)
     if lang_license:
         out.append("<li>%s</li>" % e(lang_license))

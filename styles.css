@@ -694,6 +694,10 @@ html:not(.js) .controls {
   white-space: nowrap;
 }
 
+.entry-meta .go8 {
+  font-weight: 600;
+}
+
 .cat::before {
   content: "";
   display: inline-block;

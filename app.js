@@ -21,6 +21,7 @@
   if (!data || !Array.isArray(data.projects)) return;
 
   var GITHUB = 'https://github.com/';
+  var GO8 = 'https://go8.eu/app/';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var SHOWS = ['all', 'own', 'forks'];
   var SORTS = ['own', 'updated', 'name'];
@@ -233,6 +234,7 @@
       ),
       h('ul', { class: 'entry-meta' },
         h('li', { class: 'cat cat-' + p.category, text: item.label }),
+        p.go8 && h('li', null, h('a', { class: 'go8', href: GO8 + p.go8, text: 'Download from go8' })),
         langLicense && h('li', { text: langLicense }),
         p.updated && h('li', null, 'Updated ', h('time', { datetime: p.updated, text: monthYear(p.updated) })),
         p.stars > 0 && h('li', null,
