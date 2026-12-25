@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neatplusone: index of open-source projects</title>
+<meta name="description" content="Every public repository of the neatplusone GitHub organisation in one list: browser extensions, desktop apps, self-hosted and web apps, command-line tools and forks. Filter by category or search.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="neatplusone: index of open-source projects">
+<meta property="og:description" content="Browser extensions, desktop apps, self-hosted and web apps, command-line tools and forks from the neatplusone GitHub organisation.">
+<meta property="og:url" content="https://neatplusone.github.io/">
+<meta property="og:image" content="https://neatplusone.github.io/assets/gitsktop-walkthrough.jpg">
+<link rel="canonical" href="https://neatplusone.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list</a>
+
+<header class="wrap masthead">
+  <a class="brand" href="./" aria-label="neatplusone, home">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="#b4212b"/><path d="M6 16h10M11 11v10" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M19.5 12.5 23.5 10v12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    neatplusone
+  </a>
+  <a class="masthead-link" href="https://github.com/neatplusone">github.com/neatplusone</a>
+</header>
+
+<main>
+  <div class="wrap intro">
+    <h1>Open-source projects from <em>neatplusone</em></h1>
+    <p class="lede"><strong id="lede-counts"><!-- build:lede -->19 public repositories: 13 started here and 6 forks of other people’s projects.<!-- /build:lede --></strong> Browser extensions, desktop apps, things to run on your own server, and scripts. Each entry links to its repository on GitHub.</p>
+  </div>
+
+  <section class="wrap featured" id="featured" aria-labelledby="featured-title">
+    <h2 class="section-title" id="featured-title">Featured</h2>
+    <div class="featured-grid" id="featured-grid">
+<!-- build:featured -->
+<article class="feature"><a class="feature-shot" href="https://vidd.la/v/b1Jlorijo6"><img src="assets/gitsktop-walkthrough.jpg" alt="Gitsktop showing a workspace with three repositories, its commit history and a before-and-after comparison of a changed picture." width="1920" height="1080" loading="lazy" decoding="async"><span class="feature-play">Watch the walkthrough</span></a><div class="feature-text"><h3><a href="https://github.com/neatplusone/gitsktop">Gitsktop</a></h3><p>A desktop git client built around workspaces. Each workspace groups repositories and commits with its own name and email, so work and personal projects never get mixed up. Linux and Windows. MIT.</p><ul class="feature-links"><li><a href="https://vidd.la/v/b1Jlorijo6">Walkthrough video</a></li><li><a href="https://github.com/neatplusone/gitsktop/releases">Downloads</a></li><li><a href="https://github.com/neatplusone/gitsktop">Source</a></li></ul></div></article>
+<article class="feature"><a class="feature-shot" href="https://vidd.la/v/3sFwL9inFL"><img src="assets/ia-foss-walkthrough.jpg" alt="IA FOSS replaying a 2014 capture of a newspaper front page, with a timeline of captures above the page." width="1920" height="1080" loading="lazy" decoding="async"><span class="feature-play">Watch the walkthrough</span></a><div class="feature-text"><h3><a href="https://github.com/neatplusone/ia-foss">IA FOSS</a></h3><p>A web archive and file library you run on your own server: save a web page and go back to any earlier copy, compare two dates, publish recordings, books, pictures, video and software on their own pages. Speaks archive.org&#x27;s APIs. AGPL-3.0-or-later.</p><ul class="feature-links"><li><a href="https://vidd.la/v/3sFwL9inFL">Walkthrough video</a></li><li><a href="https://github.com/neatplusone/ia-foss">Source</a></li></ul></div></article>
+<!-- /build:featured -->
+    </div>
+  </section>
+
+  <section class="wrap catalogue" aria-labelledby="catalogue-title">
+    <h2 class="section-title" id="catalogue-title">All repositories</h2>
+
+    <noscript><p class="noscript-note">Tabs, search and sorting need JavaScript. The complete list is below.</p></noscript>
+
+    <div class="controls">
+      <div class="controls-row">
+        <div class="search" role="search">
+          <label class="visually-hidden" for="search">Search by name, description or tag</label>
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10.6 10.6 3.4 3.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Search by name, description or tag" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <fieldset class="segmented">
+          <legend class="visually-hidden">Show</legend>
+          <label><input type="radio" name="show" value="all" checked><span>Everything</span></label>
+          <label><input type="radio" name="show" value="own"><span>Own projects</span></label>
+          <label><input type="radio" name="show" value="forks"><span>Forks</span></label>
+        </fieldset>
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="own">Own projects first</option>
+            <option value="updated">Recently updated</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Category">
+<!-- build:tabs -->
+<button type="button" role="tab" id="tab-all" class="tab" data-cat="all" aria-selected="true" aria-controls="panel" tabindex="0">All <span class="tab-count">19</span></button>
+<button type="button" role="tab" id="tab-browser" class="tab" data-cat="browser" aria-selected="false" aria-controls="panel" tabindex="-1">Browser extensions <span class="tab-count">7</span></button>
+<button type="button" role="tab" id="tab-desktop" class="tab" data-cat="desktop" aria-selected="false" aria-controls="panel" tabindex="-1">Desktop apps <span class="tab-count">1</span></button>
+<button type="button" role="tab" id="tab-selfhosted" class="tab" data-cat="selfhosted" aria-selected="false" aria-controls="panel" tabindex="-1">Self-hosted &amp; web <span class="tab-count">6</span></button>
+<button type="button" role="tab" id="tab-cli" class="tab" data-cat="cli" aria-selected="false" aria-controls="panel" tabindex="-1">Command line &amp; scripts <span class="tab-count">5</span></button>
+<button type="button" role="tab" id="tab-android" class="tab is-empty" data-cat="android" aria-selected="false" aria-controls="panel" tabindex="-1">Android <span class="tab-count">0</span></button>
+<button type="button" role="tab" id="tab-library" class="tab is-empty" data-cat="library" aria-selected="false" aria-controls="panel" tabindex="-1">Libraries &amp; snippets <span class="tab-count">0</span></button>
+<!-- /build:tabs -->
+      </div>
+    </div>
+
+    <div id="panel">
+      <div class="statusbar">
+        <p id="status" role="status"><!-- build:status -->19 repositories<!-- /build:status --></p>
+        <button class="linkbutton" id="clear" type="button" hidden>Clear filters</button>
+      </div>
+      <div id="list" tabindex="-1">
+<!-- build:list -->
+<section class="group" aria-labelledby="group-own">
+<h3 class="group-title" id="group-own">Own projects <span class="count">13</span></h3>
+<ul class="entries">
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/gitsktop">gitsktop</a></p></div><div class="entry-body"><p class="entry-desc">Desktop git client built around workspaces. Each workspace groups repositories and commits with its own name and email, so work and personal projects never get mixed up. Works with GitHub, GitLab, Codeberg, Gitea and Forgejo through your system git.</p><ul class="entry-tags" aria-label="Tags"><li>git</li><li>Linux</li><li>Windows</li></ul></div><ul class="entry-meta"><li class="cat cat-desktop">Desktop apps</li><li>TypeScript · MIT</li><li>Updated <time datetime="2026-12-25">Dec 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/ia-foss">ia-foss</a></p></div><div class="entry-body"><p class="entry-desc">A web archive and file library you run on your own server. Save a web page and go back to any earlier copy, compare two dates, and publish recordings, books, pictures, video and software on their own pages. Speaks archive.org&#x27;s APIs.</p><ul class="entry-tags" aria-label="Tags"><li>web archive</li><li>Wayback Machine</li><li>archive.org</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>TypeScript · AGPL-3.0-or-later</li><li>Updated <time datetime="2026-12-25">Dec 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-tubeplus">brext-tubeplus</a></p></div><div class="entry-body"><p class="entry-desc">Small YouTube player add-on: a default playback speed that sticks, a speed button, volume boost up to 600% and frame screenshots. No dependencies and no tracking.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>Chrome</li><li>YouTube</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript</li><li>Updated <time datetime="2026-12-10">Dec 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-barbora">brext-barbora</a></p></div><div class="entry-body"><p class="entry-desc">Changes Barbora shop URLs so that product lists are sorted cheapest first by default.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>Chrome</li><li>shopping</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript</li><li>Updated <time datetime="2026-11-22">Nov 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-24H-BrowserTimeEverywhere">brext-24H-BrowserTimeEverywhere</a></p></div><div class="entry-body"><p class="entry-desc">Rewrites 12-hour times on web pages as 24-hour times, including ranges such as “3–6 pm”. Settings per site in the toolbar popup. Also comes as a userscript.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>userscript</li><li>time format</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript</li><li>Updated <time datetime="2026-11-01">Nov 2026</time></li><li><span aria-hidden="true">★</span> 5<span class="visually-hidden"> stars</span></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-ServerSpy">brext-ServerSpy</a></p><p class="entry-origin">Based on <a href="https://github.com/100apps/ServerSpy">100apps/ServerSpy</a></p></div><div class="entry-body"><p class="entry-desc">Shows the IP address, server software and HTTP response headers of the site you are visiting, with lookup links for the IP. Manifest V3, no dependencies.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>Chrome</li><li>HTTP headers</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript</li><li>Updated <time datetime="2026-10-25">Oct 2026</time></li><li><span aria-hidden="true">★</span> 4<span class="visually-hidden"> stars</span></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/openwrt_simpler_wakeonlan">openwrt_simpler_wakeonlan</a></p></div><div class="entry-body"><p class="entry-desc">Small web server with a page for waking devices on your network by MAC address (Wake-on-LAN). Keeps the device list in a JSON file. Runs on OpenWrt routers, Linux, Windows and macOS, or in Docker.</p><ul class="entry-tags" aria-label="Tags"><li>Wake-on-LAN</li><li>OpenWrt</li><li>Docker</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>Go · AGPL-3.0</li><li>Updated <time datetime="2026-07-18">Jul 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/simple_openwrt">simple_openwrt</a></p></div><div class="entry-body"><p class="entry-desc">A simpler OpenWrt dashboard, inspired by the GL.iNet interface. Only a README so far.</p><ul class="entry-tags" aria-label="Tags"><li>OpenWrt</li><li>router</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>Updated <time datetime="2025-04-23">Apr 2025</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/m3u8-hls-dumper">m3u8-hls-dumper</a></p></div><div class="entry-body"><p class="entry-desc">Bash tool that dumps an HTTP Live Streaming (HLS) stream, live or on demand, exactly as served: every video chunk, resolution and audio track, with no transformation.</p><ul class="entry-tags" aria-label="Tags"><li>HLS</li><li>m3u8</li><li>video</li><li>Bash</li></ul></div><ul class="entry-meta"><li class="cat cat-cli">Command line &amp; scripts</li><li>Shell · AGPL-3.0</li><li>Updated <time datetime="2025-03-21">Mar 2025</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/ffenmass2">ffenmass2</a></p></div><div class="entry-body"><p class="entry-desc">Runs FFmpeg over a whole directory tree and recreates the same folders and file names in the output. Skips files already processed and ignores files that are not media. PowerShell and Bash.</p><ul class="entry-tags" aria-label="Tags"><li>FFmpeg</li><li>video</li><li>encoding</li><li>PowerShell</li><li>Bash</li></ul></div><ul class="entry-meta"><li class="cat cat-cli">Command line &amp; scripts</li><li>MIT</li><li>Updated <time datetime="2025-02-09">Feb 2025</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/git_migrationtools">git_migrationtools</a></p></div><div class="entry-body"><p class="entry-desc">Shell scripts for moving repositories in bulk between Git hosts: GitHub, Gitea, Forgejo and GitLab.</p><ul class="entry-tags" aria-label="Tags"><li>git</li><li>migration</li><li>GitHub</li><li>Gitea</li><li>Forgejo</li><li>GitLab</li></ul></div><ul class="entry-meta"><li class="cat cat-cli">Command line &amp; scripts</li><li>Shell</li><li>Updated <time datetime="2024-11-03">Nov 2024</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-javascript-detector">brext-javascript-detector</a></p></div><div class="entry-body"><p class="entry-desc">Extension with a toolbar popup, named JavaScript Detector. The repository has no README yet.</p></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript</li><li>Updated <time datetime="2024-11-02">Nov 2024</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/cheatsheets-xiny">cheatsheets-xiny</a></p><p class="entry-origin">Based on <a href="https://github.com/rstacruz/cheatsheets">rstacruz/cheatsheets</a></p></div><div class="entry-body"><p class="entry-desc">A collection of developer cheatsheets published as a static site, built on the Devhints cheatsheets.</p><ul class="entry-tags" aria-label="Tags"><li>cheatsheets</li><li>static site</li><li>Jekyll</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>SCSS · MIT</li><li>Updated <time datetime="2023-01-28">Jan 2023</time></li></ul></li>
+</ul>
+</section>
+<section class="group" aria-labelledby="group-forks">
+<h3 class="group-title" id="group-forks">Forks <span class="count">6</span></h3>
+<ul class="entries">
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-stream-detector">brext-stream-detector</a><span class="flag flag-fork">Fork</span></p><p class="entry-origin">Fork of <a href="https://github.com/54ac/stream-detector">54ac/stream-detector</a></p></div><div class="entry-body"><p class="entry-desc">Firefox add-on that keeps track of the manifests used by streaming protocols on a page and helps download the media. This fork can leave cookies out, clean the page title with a regex, use the page title as the default file name, and build an mpv command with the referrer.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>HLS</li><li>DASH</li><li>streaming</li><li>mpv</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>JavaScript · MPL-2.0</li><li>Updated <time datetime="2026-11-01">Nov 2026</time></li><li><span aria-hidden="true">★</span> 43<span class="visually-hidden"> stars</span></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/brext-CSS-Used-Universal">brext-CSS-Used-Universal</a><span class="flag flag-fork">Fork</span></p><p class="entry-origin">Fork of <a href="https://github.com/painty/CSS-Used-ChromeExt">painty/CSS-Used-ChromeExt</a></p></div><div class="entry-body"><p class="entry-desc">Collects every CSS rule used by a selected element and its children. A fork of the CSS Used extension that also runs in Firefox.</p><ul class="entry-tags" aria-label="Tags"><li>Firefox</li><li>Chrome</li><li>CSS</li><li>developer tools</li></ul></div><ul class="entry-meta"><li class="cat cat-browser">Browser extensions</li><li>TypeScript · MIT</li><li>Updated <time datetime="2026-10-30">Oct 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/gossa-simple-web-server">gossa-simple-web-server</a><span class="flag flag-fork">Fork</span></p><p class="entry-origin">Fork of <a href="https://github.com/pldubouilh/gossa">pldubouilh/gossa</a></p></div><div class="entry-body"><p class="entry-desc">A fast and simple file server with a web interface that plays media. It replaces simpler-http-server in this organisation.</p><ul class="entry-tags" aria-label="Tags"><li>file server</li><li>media</li><li>upload</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>Go · MIT</li><li>Updated <time datetime="2026-07-03">Jul 2026</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/download-tiles-plus">download-tiles-plus</a><span class="flag flag-fork">Fork</span></p><p class="entry-origin">Fork of <a href="https://github.com/simonw/download-tiles">simonw/download-tiles</a></p></div><div class="entry-body"><p class="entry-desc">Fork of download-tiles in which you can set the Referer header. Adds failover and a fix for SQLite concurrency.</p><ul class="entry-tags" aria-label="Tags"><li>map tiles</li><li>SQLite</li><li>Python</li></ul></div><ul class="entry-meta"><li class="cat cat-cli">Command line &amp; scripts</li><li>Python · Apache-2.0</li><li>Updated <time datetime="2025-08-07">Aug 2025</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/simpler-http-server">simpler-http-server</a><span class="flag flag-fork">Fork</span><span class="flag flag-archived">Archived</span></p><p class="entry-origin">Fork of <a href="https://github.com/TheWaWaR/simple-http-server">TheWaWaR/simple-http-server</a></p></div><div class="entry-body"><p class="entry-desc">Simple HTTP file server in Rust with a small upload API in the style of transfer.sh. Deprecated in favour of gossa-simple-web-server.</p><ul class="entry-tags" aria-label="Tags"><li>file server</li><li>upload</li><li>Windows</li><li>macOS</li><li>Linux</li></ul></div><ul class="entry-meta"><li class="cat cat-selfhosted">Self-hosted &amp; web</li><li>Rust · MIT</li><li>Updated <time datetime="2024-05-09">May 2024</time></li></ul></li>
+<li class="entry"><div class="entry-head"><p class="entry-name"><a href="https://github.com/neatplusone/wayback-machine-downloader2">wayback-machine-downloader2</a><span class="flag flag-fork">Fork</span><span class="flag flag-archived">Archived</span></p><p class="entry-origin">Fork of <a href="https://github.com/hartator/wayback-machine-downloader">hartator/wayback-machine-downloader</a></p></div><div class="entry-body"><p class="entry-desc">Downloads an entire website from the Wayback Machine.</p><ul class="entry-tags" aria-label="Tags"><li>Wayback Machine</li><li>web archive</li><li>Ruby</li></ul></div><ul class="entry-meta"><li class="cat cat-cli">Command line &amp; scripts</li><li>Ruby · Other</li><li>Updated <time datetime="2024-02-03">Feb 2024</time></li><li><span aria-hidden="true">★</span> 1<span class="visually-hidden"> star</span></li></ul></li>
+</ul>
+</section>
+<!-- /build:list -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Every project has its own licence; see its repository. Forks belong to their original authors, who are credited on each entry.</p>
+    <p>This page is a static site with no trackers. Source: <a href="https://github.com/neatplusone/neatplusone.github.io">neatplusone/neatplusone.github.io</a>.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

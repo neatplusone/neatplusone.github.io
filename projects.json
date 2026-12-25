@@ -1,0 +1,316 @@
+{
+  "org": "neatplusone",
+  "categories": [
+    {
+      "id": "browser",
+      "label": "Browser extensions"
+    },
+    {
+      "id": "desktop",
+      "label": "Desktop apps"
+    },
+    {
+      "id": "selfhosted",
+      "label": "Self-hosted & web"
+    },
+    {
+      "id": "cli",
+      "label": "Command line & scripts"
+    },
+    {
+      "id": "android",
+      "label": "Android"
+    },
+    {
+      "id": "library",
+      "label": "Libraries & snippets"
+    }
+  ],
+  "projects": [
+    {
+      "name": "gitsktop",
+      "category": "desktop",
+      "description": "Desktop git client built around workspaces. Each workspace groups repositories and commits with its own name and email, so work and personal projects never get mixed up. Works with GitHub, GitLab, Codeberg, Gitea and Forgejo through your system git.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated": "2026-12-25",
+      "tags": [
+        "git",
+        "Linux",
+        "Windows"
+      ],
+      "featured": {
+        "title": "Gitsktop",
+        "summary": "A desktop git client built around workspaces. Each workspace groups repositories and commits with its own name and email, so work and personal projects never get mixed up. Linux and Windows. MIT.",
+        "image": "assets/gitsktop-walkthrough.jpg",
+        "imageAlt": "Gitsktop showing a workspace with three repositories, its commit history and a before-and-after comparison of a changed picture.",
+        "video": "https://vidd.la/v/b1Jlorijo6",
+        "links": [
+          {
+            "label": "Downloads",
+            "url": "https://github.com/neatplusone/gitsktop/releases"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ia-foss",
+      "category": "selfhosted",
+      "description": "A web archive and file library you run on your own server. Save a web page and go back to any earlier copy, compare two dates, and publish recordings, books, pictures, video and software on their own pages. Speaks archive.org's APIs.",
+      "language": "TypeScript",
+      "license": "AGPL-3.0-or-later",
+      "updated": "2026-12-25",
+      "tags": [
+        "web archive",
+        "Wayback Machine",
+        "archive.org"
+      ],
+      "featured": {
+        "title": "IA FOSS",
+        "summary": "A web archive and file library you run on your own server: save a web page and go back to any earlier copy, compare two dates, publish recordings, books, pictures, video and software on their own pages. Speaks archive.org's APIs. AGPL-3.0-or-later.",
+        "image": "assets/ia-foss-walkthrough.jpg",
+        "imageAlt": "IA FOSS replaying a 2014 capture of a newspaper front page, with a timeline of captures above the page.",
+        "video": "https://vidd.la/v/3sFwL9inFL",
+        "links": []
+      }
+    },
+    {
+      "name": "brext-tubeplus",
+      "category": "browser",
+      "description": "Small YouTube player add-on: a default playback speed that sticks, a speed button, volume boost up to 600% and frame screenshots. No dependencies and no tracking.",
+      "language": "JavaScript",
+      "updated": "2026-12-10",
+      "tags": [
+        "Firefox",
+        "Chrome",
+        "YouTube"
+      ]
+    },
+    {
+      "name": "brext-barbora",
+      "category": "browser",
+      "description": "Changes Barbora shop URLs so that product lists are sorted cheapest first by default.",
+      "language": "JavaScript",
+      "updated": "2026-11-22",
+      "tags": [
+        "Firefox",
+        "Chrome",
+        "shopping"
+      ]
+    },
+    {
+      "name": "brext-24H-BrowserTimeEverywhere",
+      "category": "browser",
+      "description": "Rewrites 12-hour times on web pages as 24-hour times, including ranges such as “3–6 pm”. Settings per site in the toolbar popup. Also comes as a userscript.",
+      "language": "JavaScript",
+      "updated": "2026-11-01",
+      "stars": 5,
+      "tags": [
+        "Firefox",
+        "userscript",
+        "time format"
+      ]
+    },
+    {
+      "name": "brext-ServerSpy",
+      "category": "browser",
+      "description": "Shows the IP address, server software and HTTP response headers of the site you are visiting, with lookup links for the IP. Manifest V3, no dependencies.",
+      "language": "JavaScript",
+      "upstream": "100apps/ServerSpy",
+      "updated": "2026-10-25",
+      "stars": 4,
+      "tags": [
+        "Firefox",
+        "Chrome",
+        "HTTP headers"
+      ]
+    },
+    {
+      "name": "brext-javascript-detector",
+      "category": "browser",
+      "description": "Extension with a toolbar popup, named JavaScript Detector. The repository has no README yet.",
+      "language": "JavaScript",
+      "updated": "2024-11-02",
+      "tags": []
+    },
+    {
+      "name": "openwrt_simpler_wakeonlan",
+      "category": "selfhosted",
+      "description": "Small web server with a page for waking devices on your network by MAC address (Wake-on-LAN). Keeps the device list in a JSON file. Runs on OpenWrt routers, Linux, Windows and macOS, or in Docker.",
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "updated": "2026-07-18",
+      "tags": [
+        "Wake-on-LAN",
+        "OpenWrt",
+        "Docker"
+      ]
+    },
+    {
+      "name": "simple_openwrt",
+      "category": "selfhosted",
+      "description": "A simpler OpenWrt dashboard, inspired by the GL.iNet interface. Only a README so far.",
+      "updated": "2025-04-23",
+      "tags": [
+        "OpenWrt",
+        "router"
+      ]
+    },
+    {
+      "name": "cheatsheets-xiny",
+      "category": "selfhosted",
+      "description": "A collection of developer cheatsheets published as a static site, built on the Devhints cheatsheets.",
+      "language": "SCSS",
+      "license": "MIT",
+      "upstream": "rstacruz/cheatsheets",
+      "updated": "2023-01-28",
+      "tags": [
+        "cheatsheets",
+        "static site",
+        "Jekyll"
+      ]
+    },
+    {
+      "name": "m3u8-hls-dumper",
+      "category": "cli",
+      "description": "Bash tool that dumps an HTTP Live Streaming (HLS) stream, live or on demand, exactly as served: every video chunk, resolution and audio track, with no transformation.",
+      "language": "Shell",
+      "license": "AGPL-3.0",
+      "updated": "2025-03-21",
+      "tags": [
+        "HLS",
+        "m3u8",
+        "video",
+        "Bash"
+      ]
+    },
+    {
+      "name": "ffenmass2",
+      "category": "cli",
+      "description": "Runs FFmpeg over a whole directory tree and recreates the same folders and file names in the output. Skips files already processed and ignores files that are not media. PowerShell and Bash.",
+      "license": "MIT",
+      "updated": "2025-02-09",
+      "tags": [
+        "FFmpeg",
+        "video",
+        "encoding",
+        "PowerShell",
+        "Bash"
+      ]
+    },
+    {
+      "name": "git_migrationtools",
+      "category": "cli",
+      "description": "Shell scripts for moving repositories in bulk between Git hosts: GitHub, Gitea, Forgejo and GitLab.",
+      "language": "Shell",
+      "updated": "2024-11-03",
+      "tags": [
+        "git",
+        "migration",
+        "GitHub",
+        "Gitea",
+        "Forgejo",
+        "GitLab"
+      ]
+    },
+    {
+      "name": "brext-stream-detector",
+      "category": "browser",
+      "fork": true,
+      "upstream": "54ac/stream-detector",
+      "description": "Firefox add-on that keeps track of the manifests used by streaming protocols on a page and helps download the media. This fork can leave cookies out, clean the page title with a regex, use the page title as the default file name, and build an mpv command with the referrer.",
+      "language": "JavaScript",
+      "license": "MPL-2.0",
+      "updated": "2026-11-01",
+      "stars": 43,
+      "tags": [
+        "Firefox",
+        "HLS",
+        "DASH",
+        "streaming",
+        "mpv"
+      ]
+    },
+    {
+      "name": "brext-CSS-Used-Universal",
+      "category": "browser",
+      "fork": true,
+      "upstream": "painty/CSS-Used-ChromeExt",
+      "description": "Collects every CSS rule used by a selected element and its children. A fork of the CSS Used extension that also runs in Firefox.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated": "2026-10-30",
+      "tags": [
+        "Firefox",
+        "Chrome",
+        "CSS",
+        "developer tools"
+      ]
+    },
+    {
+      "name": "gossa-simple-web-server",
+      "category": "selfhosted",
+      "fork": true,
+      "upstream": "pldubouilh/gossa",
+      "description": "A fast and simple file server with a web interface that plays media. It replaces simpler-http-server in this organisation.",
+      "language": "Go",
+      "license": "MIT",
+      "updated": "2026-07-03",
+      "tags": [
+        "file server",
+        "media",
+        "upload"
+      ]
+    },
+    {
+      "name": "simpler-http-server",
+      "category": "selfhosted",
+      "fork": true,
+      "archived": true,
+      "upstream": "TheWaWaR/simple-http-server",
+      "description": "Simple HTTP file server in Rust with a small upload API in the style of transfer.sh. Deprecated in favour of gossa-simple-web-server.",
+      "language": "Rust",
+      "license": "MIT",
+      "updated": "2024-05-09",
+      "tags": [
+        "file server",
+        "upload",
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    {
+      "name": "download-tiles-plus",
+      "category": "cli",
+      "fork": true,
+      "upstream": "simonw/download-tiles",
+      "description": "Fork of download-tiles in which you can set the Referer header. Adds failover and a fix for SQLite concurrency.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "updated": "2025-08-07",
+      "tags": [
+        "map tiles",
+        "SQLite",
+        "Python"
+      ]
+    },
+    {
+      "name": "wayback-machine-downloader2",
+      "category": "cli",
+      "fork": true,
+      "archived": true,
+      "upstream": "hartator/wayback-machine-downloader",
+      "description": "Downloads an entire website from the Wayback Machine.",
+      "language": "Ruby",
+      "license": "Other",
+      "updated": "2024-02-03",
+      "stars": 1,
+      "tags": [
+        "Wayback Machine",
+        "web archive",
+        "Ruby"
+      ]
+    }
+  ]
+}
