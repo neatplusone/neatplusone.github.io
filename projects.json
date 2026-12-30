@@ -54,6 +54,27 @@
       }
     },
     {
+      "name": "lincast",
+      "category": "desktop",
+      "description": "Miracast sink for Linux. Your PC shows up as a wireless display that Android phones cast to over Wi-Fi Direct, with no shared network, and the mouse and keyboard on the mirror window control the phone.",
+      "language": "Rust",
+      "license": "LGPL-2.1",
+      "updated": "2026-12-30",
+      "tags": [
+        "Miracast",
+        "Wi-Fi Direct",
+        "Linux"
+      ],
+      "featured": {
+        "title": "lincast",
+        "summary": "Turns a Linux PC into a Miracast wireless display: the phone finds it over Wi-Fi Direct, its screen appears in a window, and clicks and typing there go back to the phone over UIBC. Early development. LGPL-2.1.",
+        "image": "assets/lincast-walkthrough.jpg",
+        "imageAlt": "lincast's window mirroring a phone note, with text typed on the PC keyboard appearing on the phone.",
+        "video": "https://vidd.la/v/1UuDtarvJF",
+        "links": []
+      }
+    },
+    {
       "name": "ia-foss",
       "category": "selfhosted",
       "description": "A web archive and file library you run on your own server. Save a web page and go back to any earlier copy, compare two dates, and publish recordings, books, pictures, video and software on their own pages. Speaks archive.org's APIs.",
