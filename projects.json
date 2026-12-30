@@ -187,10 +187,13 @@
     {
       "name": "brext-javascript-detector",
       "category": "browser",
-      "description": "Extension with a toolbar popup, named JavaScript Detector. The repository has no README yet.",
+      "description": "Tiny Firefox extension that lists the JavaScript files a page loads, with a button to copy all their URLs.",
       "language": "JavaScript",
-      "updated": "2024-11-02",
-      "tags": []
+      "updated": "2026-12-30",
+      "tags": [
+        "Firefox",
+        "JavaScript"
+      ]
     },
     {
       "name": "openwrt_simpler_wakeonlan",
